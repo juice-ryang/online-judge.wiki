@@ -16,8 +16,6 @@ Options:
 
 `-j` 나 `--json` 옵션을 붙여, in/out 내용을 json으로 저장합니다.
 
-- [ ] json을 필수로 해야하나?
-
 ### Captured JSON Format
 `python tcap.py test5.py -j test.json`
 ```json
@@ -89,3 +87,9 @@ Expected 2 b'2\r\n************\r\n************\r\n**        **\r\n**        **\r
 Output 2 b'2\r\n************\r\n************\r\n**        **\r\n**        **\r\n**        **\r\n**        **\r\n**        **\r\n**        **\r\n**        **\r\n**        **\r\n************\r\n************\r\n\r\n'
 [PASS] 2
 ```
+
+### ETC
+- 33a6fa2a2f1c9b24124c10623609d6137689f261 를 보면 테스트코드에 time.sleep(1)이 들어갔을 때도 잘 동작하는지를 볼 수 있습니다.
+- [ ] json을 필수로 해야할까요?
+- [ ] 다른 문서에 아직 .in.txt와 .out.txt가 남아있는데 내가 Juice500에게 이야기를 덜 했거나 설득을 덜 하지 않았을까..
+- 배터리 5% :)
