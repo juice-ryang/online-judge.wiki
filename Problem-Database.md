@@ -1,4 +1,5 @@
 # DB는 사용하지 않는다. 내부 File System을 사용한다.
+# 이 모든 건 /problems라는 폴더 안에 있다!
 - 폴더 구조: 2-level /problemset/problem
     - Level 1: Problem set name
     - Level 2: Problem name
