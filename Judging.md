@@ -4,6 +4,7 @@
 
 # process_capsule?
 - 프로그램을 실행시켜
+    - no sandbox yet.
 - 각 인풋 라인 당, 나와야 할 출력을 검사합니다.
 - stdout과 stderr를 구분하지 않습니다.
     - [ ] in/out generater가 필요할 듯. `inoutgen.py prob1.py %d`
@@ -13,3 +14,4 @@
 # etc
 - algospot의 경우, [이미 실행시킨 후 differ에 in/out을 보내네용.](https://github.com/jongman/algospot/blob/master/www/judge/tasks.py#L187)
     - algospot [differs](https://github.com/jongman/algospot/blob/master/www/judge/differs.py)
+    - 여기보면 스페셜 저지는 결국 프로그램을 한번 더 돌리네용.
