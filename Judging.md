@@ -6,8 +6,9 @@
 - 프로그램을 실행시켜
     - no sandbox yet.
 - 각 인풋 라인 당, 나와야 할 출력을 검사합니다.
-- stdout과 stderr를 구분하지 않습니다.
-    - [ ] in/out generater가 필요할 듯.
+- 가져오는 결과물이 stdout과 stderr를 합쳐서 가져옵니다.
+- 근데 stdout에 input()으로 받은 stdin도 같이 들어오네요. (화면에 보이니까요.)
+    - [ ] terminal capturer(in->out generater)가 필요할 듯.
         - `inoutgen.py prob1.py %d`
         - `inoutgen.py prob1.py %d < in`
         - 얠 통해서 실행하고 in을 입력하면, 해당하는 in과 out을 둘다 기록해주는거지.
