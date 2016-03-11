@@ -16,7 +16,7 @@
 - R0. 프로그램을 실행시켜, 각 인풋 라인 당, 나와야 할 출력을 검사합니다.
 - 가져오는 결과물이 stdout과 stderr를 합쳐서 가져옵니다.
 - 근데 stdout에 input()으로 받은 stdin도 같이 들어오네요. (화면에 보이니까요.)
-    - [ ] terminal capturer(in->out generater)가 필요할 듯. (매번 화면을 드래그 할 순 없잖아?)
+    - [v] [[terminal capturer(in->out generater)가 필요할 듯. (매번 화면을 드래그 할 순 없잖아?)|Creating TestCase]]
         - `tcap.py prob1.py %d`
         - 얠 통해서 실행하고 in을 입력하면, 해당하는 in과 out을 둘다 기록해주는거지.
 - 실행 중 발생하는 segmentation fault라던지 python exception을 검출합니다.
