@@ -17,7 +17,7 @@
 - 가져오는 결과물이 stdout과 stderr를 합쳐서 가져옵니다.
 - 근데 stdout에 input()으로 받은 stdin도 같이 들어오네요. (화면에 보이니까요.)
     - [x] [[terminal capturer(in->out generater)가 필요할 듯. (매번 화면을 드래그 할 순 없잖아?)|Creating TestCase]]
-        - `terminal_capsule.py prob1.py %d`
+        - `terminal_capsule.py prob1.py --mode capture --out prob1.00.out < prob1.oo.in`
         - 얠 통해서 실행하고 in을 입력하면, 해당하는 in과 out을 둘다 기록해주는거지.
 - 실행 중 발생하는 segmentation fault라던지 python exception을 검출합니다.
 - 실행 중 발생하는 모든 결과물을 log로 저장합니다.
