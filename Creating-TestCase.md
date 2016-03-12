@@ -1,23 +1,26 @@
-# tcap.py
-`python tcap.py --help`
+# terminal_capsule.py
+`python terminal_capsule.py --help`
 ```
-Usage: tcap.py [OPTIONS] PROGRAM
+Usage: terminal_capsule.py [OPTIONS] PROGRAM
+
+  Entrypoint for Terminal Capsule.
 
 Options:
-  -j, --json PATH
-  --mode [capture|playback|validate]
-  --help                          Show this message and exit.
-```
+  -m, --mode [validate|playback|capture]
+  -j, --json PATH                 Generate .json (or playback/validate)
+  -o, --out FILENAME              Generate .out  (or logging)
+  -t, --timeout INTEGER           Set timeout (default: .05s, validate: 2.5s)
+  --help                          Show this message and exit.```
 
 ## Capture 모드
-`python tcap.py test5.py`
+`python terminal_capsule.py test5.py`
 
 테스트용 프로그램 (여기서는 `test5.py`)을 실행시키고, in/out 내용을 전달합니다.
 
 `-j` 나 `--json` 옵션을 붙여, in/out 내용을 json으로 저장합니다.
 
 ### Captured JSON Format
-`python tcap.py test5.py -j test.json`
+`python terminal_capsule.py test5.py -j test.json`
 ```json
 [
   [
@@ -50,7 +53,7 @@ Options:
 (stdin, stdout+stderr)의 순서대로 누적되어 있습니다.
 
 ## Playback(재생) 모드
-`python tcap.py test5.py -j test.json --mode playback`
+`python terminal_capsule.py test5.py -j test.json --mode playback`
 ```
 Width of Square = 12
 Thickness of Square = 2
@@ -69,7 +72,7 @@ Thickness of Square = 2
 ```
 
 ## Validate(검사) 모드
-`python tcap.py test5.py -j test.json --mode validate`
+`python terminal_capsule.py test5.py -j test.json --mode validate`
 ```
 -----
 Input 0 None
@@ -90,6 +93,5 @@ Output 2 b'2\r\n************\r\n************\r\n**        **\r\n**        **\r\n
 
 ### ETC
 - [여기를 보면 테스트코드에 time.sleep()이 들어갔을 때도 잘 동작하는지](https://github.com/juice-ryang/online-judge/commit/33a6fa2a2f1c9b24124c10623609d6137689f261)를 볼 수 있습니다.
-- [ ] json을 필수로 해야할까요?
 - [ ] 다른 문서에 아직 .in.txt와 .out.txt가 남아있는데 내가 Juice500에게 이야기를 덜 했거나 설득을 덜 하지 않았을까..
 - 배터리 5% :)
