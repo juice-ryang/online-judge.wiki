@@ -10,7 +10,8 @@ Options:
   -j, --json PATH                 Generate .json (or playback/validate)
   -o, --out FILENAME              Generate .out  (or logging)
   -t, --timeout INTEGER           Set timeout (default: .05s, validate: 2.5s)
-  --help                          Show this message and exit.```
+  --help                          Show this message and exit.
+```
 
 ## Capture 모드
 `python terminal_capsule.py test5.py`
