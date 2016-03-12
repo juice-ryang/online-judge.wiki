@@ -13,6 +13,24 @@ Options:
   --help                          Show this message and exit.
 ```
 
+```python
+import terminal_capsule
+help(terminal_capsule)
+
+    NAME
+        terminal_capsule - TerminalCapsule: CAPTURE, PLAYBACK, and VALIDATE I/O for ProcessCapsule.
+
+    FUNCTIONS
+        Capture(this_program, to_json=None, logfile=None, timeout=None)
+            Run `this_program` by ProcessCapsule and Capture I/O `to_json`.
+
+        Playback(this_program, from_json, logfile=None, timeout=None)
+            Read I/O `from_json` and Playback it to `this_program`.
+
+        Validate(this_program, from_json, logfile=None, max_retries=50, timeout=None)
+            Read I/O `from_json` and Validate it to `this_program`.
+```
+
 ## Capture 모드
 `python terminal_capsule.py test5.py`
 
@@ -98,7 +116,7 @@ Output 2 b'2\r\n************\r\n************\r\n**        **\r\n**        **\r\n
 [PASS] 2
 ```
 
-### ETC
+## ETC
 - [여기를 보면 테스트코드에 time.sleep()이 들어갔을 때도 잘 동작하는지](https://github.com/juice-ryang/online-judge/commit/33a6fa2a2f1c9b24124c10623609d6137689f261)를 볼 수 있습니다.
 - [ ] 다른 문서에 아직 .in.txt와 .out.txt가 남아있는데 내가 Juice500에게 이야기를 덜 했거나 설득을 덜 하지 않았을까..
 - 배터리 5% :)
