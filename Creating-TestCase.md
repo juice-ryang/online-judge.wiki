@@ -18,9 +18,9 @@ Options:
 
 테스트용 프로그램 (여기서는 `test5.py`)을 실행시키고, in/out 내용을 전달합니다.
 
+### Captured JSON Format
 `-j` 나 `--json` 옵션을 붙여, in/out 내용을 json으로 저장합니다.
 
-### Captured JSON Format
 `python terminal_capsule.py test5.py -j test.json`
 ```json
 [
@@ -52,6 +52,12 @@ Options:
 ]
 ```
 (stdin, stdout+stderr)의 순서대로 누적되어 있습니다.
+
+### Captured .out
+`-o` 나 `--out` 옵션을 붙여, out 내용을 .out으로 저장합니다.
+
+`python terminal_capsule.py test5.py -o test.out < test.in`
+
 
 ## Playback(재생) 모드
 `python terminal_capsule.py test5.py -j test.json --mode playback`
