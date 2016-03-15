@@ -1,4 +1,18 @@
 # terminal_capsule.py
+terminal_capsule.py는 2가지 버전이 있는데, 하나는 **라이브러리용**, 다른 하나는 **실행용**입니다.
+
+(`OnlineJudgeServer/terminal_capsule.py`가 **라이브러리용**입니다.)
+
+## 자세한 실행 예시가 아래에 나와 있지만, [TL;DR].
+0. **Input 리다이렉션을 사용할 수 없습니다!**
+1. Testcase를 생성할 폴더로 간다. 같은 pyenv 환경을 사용하고 있어야 합니다.
+2. `python ~/online-judge/terminal_capsule.py 테스트타겟.py -j 00.json`
+    - 테스트타겟.py를 실행시키고, 거기서 사용자가 입력하고 그를 통해 받은 출력을 00.json으로 저장합니다.
+3. `python ~/online-judge/terminal_capsule.py 테스트타겟.py -j 00.json -m playback`
+    - 위에서 생성한 00.json을 확인합니다.
+
+## terminal_capsule.py 설명 시작!
+### 사용자용
 `python terminal_capsule.py --help`
 ```
 Usage: terminal_capsule.py [OPTIONS] PROGRAM
@@ -13,6 +27,7 @@ Options:
   --help                          Show this message and exit.
 ```
 
+### 개발자용
 ```python
 import terminal_capsule
 help(terminal_capsule)
