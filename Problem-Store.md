@@ -45,3 +45,8 @@ ex) **problems/**`CT2015`**/**`w1p1`**/**
     ln -s ~/real_problems/Lecture1 .
     ```
 5. 서버를 재시작하면, 이제 Lecture1는 열려있습니다.
+
+## 서버에서만 보이는 문제집 만들기
+1. 아까 만든 Lecture1 문제집을 가려놓고 싶다면 Lecture1 폴더에 .jrojignore 파일을 만듭니다.
+    - .jrojignore 파일이 있는 폴더(문제집)의 경우 웹으로 접근이 불가능합니다.
+2. 서버를 재시작하면, 이제 다시 Lecture1은 보이지 않습니다.
