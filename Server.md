@@ -1,4 +1,0 @@
-- Celery를 위한 rabbitmq설치
-- ip 109
-- dns http://judge.juice500.ml http://judge.vita500.ml
-- ssh용 key를 프로젝트의 deploy key로 세팅
