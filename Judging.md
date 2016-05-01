@@ -12,7 +12,6 @@
         - `terminal_capsule.py prob1.py --mode capture --out prob1.00.out < prob1.oo.in`
         - 얠 통해서 실행하고 in을 입력하면, 해당하는 in과 out을 둘다 기록해주는거지.
 - 실행 중 발생하는 segmentation fault라던지 python exception을 검출합니다.
-- 실행 중 발생하는 모든 결과물을 log로 저장합니다.
 - 실행 파일에 Timeout을 걸 수 있음.
 
 # etc
